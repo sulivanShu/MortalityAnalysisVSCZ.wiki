@@ -36,7 +36,7 @@ Il s'agit de la modification du DCCI en cas de positivité: cela ne concerne don
 
 # Examen des données
 ## Exclusion des données invalides
-- Exclusion des individus nés avant 1920
+- Exclusion des individus nés avant 1920 (est-ce nécessaire? Problème d'erreur de saisie?)
 - exclusion des individus dont le sexe est inconnu
 
 ## Exclusion des données non-pertinentes
