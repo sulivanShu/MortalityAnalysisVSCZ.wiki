@@ -5,13 +5,15 @@
 
 en effet, selon la documentation:
 
-> Un enregistrement (ligne) évalue une infection à un patient. [...] La personne a autant d'enregistrements dans l'ensemble de données qu'elle a connu une infection par le COVID-19. Si elle n'a pas eu l'infection une fois, elle est inscrite sur la liste, et juste sur une ligne.
-> Jeden záznam (řádek) hodnotí jednu infekci pacienta. [...] Osoba má v datové sadě tolik záznamů, kolikrát prodělala infekci COVID-19. Pakliže infekci neprodělala ani jednou, je uveden, a právě na jednom řádku.
+> Jeden záznam (řádek) hodnotí jednu infekci pacienta. [...] Osoba má v datové sadě tolik záznamů, kolikrát prodělala infekci COVID-19. Pakliže infekci neprodělala ani jednou, je uveden, a právě na jednom řádku. ([Source](https://www.nzip.cz/data/2135-covid-19-prehled-populace))
+
+(Un enregistrement (ligne) évalue une infection à un patient. [...] La personne a autant d'enregistrements dans l'ensemble de données qu'elle a connu une infection par le COVID-19. Si elle n'a pas eu l'infection une fois, elle est inscrite sur la liste, et juste sur une ligne.)
 
 en outre:
 
-> Si une personne n'a pas connu la COVID-19 et n'a pas été vaccinée, sa ligne ne contient que des informations de base telles que le sexe, la catégorie des années de naissance, le décès éventuel et l'DCCI.
-> Pokud osoba neprodělala COVID-19 a ani nebyla očkována její řádek obsahuje pouze základní informace jako je pohlaví, kategorie let narození, případné úmrtí a DCCI.
+> Pokud osoba neprodělala COVID-19 a ani nebyla očkována její řádek obsahuje pouze základní informace jako je pohlaví, kategorie let narození, případné úmrtí a DCCI. ([Source](https://www.nzip.cz/data/2135-covid-19-prehled-populace))
+
+(Si une personne n'a pas connu la COVID-19 et n'a pas été vaccinée, sa ligne ne contient que des informations de base telles que le sexe, la catégorie des années de naissance, le décès éventuel et l'DCCI.)
 
 Pour identifier tous les individus de la cohorte, et non des infections qui peuvent se répéter, il ne faut retenir que les personnes jamais infectées et les infections dont l'ordinal est 1. 
 
