@@ -7,7 +7,7 @@
 - exclusion des individus dont le sexe est inconnu
 
 ## Exclusion des données non-pertinentes
-- exclusion des individus qui sont décédés avant la semaine précédant le début de la campagne de vaccination.
+- exclusion des individus qui sont décédés avant la semaine du début de la campagne de vaccination.
 
 # Biais en faveur des vaccinés
 ## Biais de la première semaine
