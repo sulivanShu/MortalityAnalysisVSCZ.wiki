@@ -34,6 +34,9 @@ Il s'agit vraisemblablement des décès covid, et non des décès TCC, car les n
 
 Il s'agit de la modification du DCCI en cas de positivité: cela ne concerne donc que les personnes infectées, et même seulement une partie d'entre eux, et non toutes la population.
 
+## Format de données
+
+
 # Examen des données
 ## Exclusion des données invalides
 - Exclusion des individus nés avant 1920 (est-ce nécessaire? Problème d'erreur de saisie?)
