@@ -51,6 +51,8 @@ Pour décéder vacciné il faut être vacciné. Or les personnes vaccinées ne s
 
 Ce biais est d'autant plus important qu'il y a un excédant de mortalité apparent en début de semaine, dû au retard de déclaration des décès du weekend de la semaine précédente; ce qui ne pourrait jamais arriver dans le groupe des personnes vaccinées, dont le décès ne peut arriver qu'après la vaccination de la première semaine.
 
+Ce biais n'existe que pour la toute première semaine de vaccination (ou de non-vaccination) de chaque sous-groupe.
+
 ## Biais d'immortalité
 Si le groupe des vaccinés et celui des non-vaccinés se recoupent partiellement, par exemple en faisant passer un individu du groupe des non-vaccinés au groupe des vaccinés parce qu'il se vaccine, cela introduit un biais d'immortalité, parce que pour se vacciner, il faut être vivant, ce qui signifie que les individus transféré dans le groupe des vaccinés ont nécessairement survécu dans celui des non-vaccinés, ce qui est un biais en faveur des non-vaccinés.
 
