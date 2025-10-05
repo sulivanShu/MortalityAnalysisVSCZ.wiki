@@ -56,6 +56,6 @@ Ce biais n'existe que pour la toute première semaine de vaccination (ou de non-
 ## Biais d'immortalité
 Si le groupe des vaccinés et celui des non-vaccinés se recoupent partiellement, par exemple en faisant passer un individu du groupe des non-vaccinés au groupe des vaccinés parce qu'il se vaccine, cela introduit un biais d'immortalité, parce que pour se vacciner, il faut être vivant, ce qui signifie que les individus transféré dans le groupe des vaccinés ont nécessairement survécu dans celui des non-vaccinés, ce qui est un biais en faveur des non-vaccinés.
 
-De même, le retirage de personnes vaccinés dans un groupe vacciné ultérieur favorise les vaccinés.
+De même, le retirage de personnes vaccinées dans un groupe vacciné ultérieur favorise les vaccinés.
 
 Par conséquent, les groupes des vaccinés et ceux des non-vaccinés doivent être strictement disjoints.
